@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Edit Plugin</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+
+<%- include("partials/header") %>
+
+<section class="filters">
+  <h2>Edit Plugin</h2>
+
+  <form method="POST" action="/plugins/<%= plugin.id %>/edit">
+    <input name="name" value="<%= plugin.name %>" required>
+    <input name="category" value="<%= plugin.category %>" required>
+    <input name="price" type="number" step="0.01" value="<%= plugin.price %>">
+    <button type="submit">Save Changes</button>
+  </form>
+</section>
+
+<%- include("partials/footer") %>
+
+</body>
+</html>

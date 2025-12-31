@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>
+            Interests Page
+        </title>
+        <link rel="stylesheet" type="text/css" href="styles.css">
+        <style>
+
+            .header {
+                background-image: url('images/musicbackground.jpg');
+            }
+
+            .sidebar {
+                display:flex;
+                flex-direction: column;
+                background-color: gray;
+                justify-content: center;
+                width: 300px;
+                padding: 10px;
+            }
+            .content {
+                background-color: whitesmoke;
+                width:900px;
+                padding: 10px;
+            }
+            .sidebar img {
+                height: auto;
+                width: 280px;
+                object-fit: contain;
+                padding: 10px;
+                justify-content: center;
+            }
+            .sidebar p {
+                text-align:center;
+            }
+
+            .sidebar .imgcont p {
+                display: none;
+            }
+            .sidebar .imgcont:hover p{
+                display:block;
+            }
+            .left {
+                float: left;
+                width: 320px;
+                height: auto;
+                padding: 15px;
+            }
+            .right {
+                float: right;
+                width: 320px;
+                height: auto;
+                padding: 15px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="header">
+            <h1>Music Production</h1>
+        </div>
+        <div class = "navigation">
+            <button type = "button" disabled>Home</button>
+            <button type = "button" onclick="location.href='gallery.html'">Gallery</button>
+        </div>
+        <div class="container">
+            <div class="sidebar">
+                <div class="imgcont">
+                <img src="images/sidebarimages/abletonmidi.jpeg" alt="abletonmidi">
+                <p>MIDI software in Ableton</p>
+                </div>
+                <div class="imgcont">
+                <img src="images/sidebarimages/samplewaveform.jpeg" alt="samplewaveform">
+                <p>Sample Waveform</p>
+                </div>
+                <div class="imgcont">
+                <img src="images/sidebarimages/vstplugin.jpg" alt="vstplugin">
+                <p>Example VST Synthesizer Plugin</p>
+                </div>
+
+            </div>
+            <div class="content">
+                <div><h2>Sampling</h2>
+                    
+                    <img class="right" src="images/contentimages/sample_01.png" alt="sample_01">
+                    <p>
+                        The basics of music production comes from the concept of putting different sounds together to make a coherent song. This is commonly referred to as sampling, finding pieces of audio and repurposing/using them to create the sound you want. Sampling can work in multiple ways.
+                        Often times, samples are one-shot audio bytes that are part of a certain instrument. A sample for a kick drum, snare drum, and hi-hat are all examples of sampling. However, the more common use of the term sampling refers to taking random audio bytes, typically from previously created songs to give a unique feel to the song.
+                        Sampling is most commonly found in hip-hop and trap; however, there is a large risk that comes with this practice. To ethically and safely sample something, one needs to get a sample "cleared." The act of clearing a sample refers to contacting the original owner of the sound file or song to get permission to use their IP in a song.
+                        On the other hand, there are services that offer samples to music producers such as <a target="_blank" href="https://splice.com">Splice</a> and <a target="_blank" href="https://cymatics.fm/">Cymatics</a>. These samples are offered royalty-free once obtained and are not required to be cleared for use.
+                    </p>
+                    <p>
+                        Another thing to keep in mind is how sampling changes depending on the audio workspace you are working in.
+                        Common digital audio workspaces or DAWs include:
+                    </p>
+                        <ul>
+                            <li>Ableton Live</li>
+                            <li>FL Studio</li>
+                            <li>Logic Pro</li>
+                        </ul>
+                    <p> 
+                        These workspaces often have different implementations of similar mechanics involving sampling. When a sample is first used, producers often have to modify the sample to fit the BPM and key of the song. With this comes warp modes, FL Studio and Ableton Live both have different warp modes available.
+                        Each one of these modes has a unique sound as they are different ways of editing the sample to match the constraints you provide. However, at the end of the day, it all comes down to personal preference as you will be able to recreate the same sound in different software. It just might take you a couple more steps.
+                    </p>
+
+                </div>
+                <div>
+                <h2>Sound Design</h2>
+                    <p>Sound design is also an integral part of music production. The interesting instruments producers use are typically created in a VST (Virtual Studio Technology) Synthesizer plugin. Producers use effects on different waveforms to create unique sounds that they can then play like a piano. Common waveforms include the sine, saw, triangle, and square waves.
+                        <img class="left" src="images/contentimages/synthwaveforms.png" alt="synthwaveforms"> 
+                        Some people devote all of their time to making unique sounds in these synthesizers. They then commercialize this practice by selling what people refer to as "presets" to producers. These presets are, as the name suggests, pre-made sounds for a specific VST synthesizer that producers could use. 
+                        Sound design seems like a relatively simple concept; however, various techniques are utilized in, specifically, EDM genres to make less "normal" sounds. Sound design also does not only refer to the creation of instruments. Sound design can also be making atmospheric sounds, effects, and various elements for texture.
+                    </p>
+                    <p>
+                        In music production, there are two sides of producers. Those that endorse the usage of presets and purists that believe producers should create all sounds from scratch. Personally, I belong in the side that endorses the usage of presets because I find it interesting to see how other people show their creativity. However, the purist side does have some solid arguments regarding intellectual property and originality.
+                        This passage is not meant to deter one from using presets but to find the practice that they enjoy the most when it comes to making music. Music is an art, and art does not have a specific wrong answer. Explore and find your fit.
+                    </p>
+                </div>
+                <div>
+                <h2>Mixing and Mastering</h2>
+                    <p>
+                        The final steps of music production involve the concepts of mixing and mastering. Mixing is the act of using different effects to clean up and modulate a sound to fit in the "mix." Someone inexperienced with mixing will most likely produce songs with a muddy feel or a thin feel lacking balance in the lower frequency and higher frequency ranges respectively.
+                        The most useful plugin/software for mixing is called the equalizer, where producers can increase and decrease the presence of specific frequencies to ensure a quality mix.
+                    </p>
+                    <p>
+                        Mastering on the other hand is not applied specifically to audio tracks, but to the song as a whole. These effects allow producers to properly glue every sound together to allow for a better sounding song. Mastering is often overlooked but remains a necessary step in the music production process to make a song sound full.
+                    </p>
+                </div>
+            </div>
+        </div>
+        <div class="footer">
+            University of Southern California 2025
+        </div>
+    </body>
+</html>

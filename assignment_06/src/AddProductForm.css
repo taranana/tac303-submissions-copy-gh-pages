@@ -1,0 +1,17 @@
+.productForm {
+    background-color: #f0f0f0;
+    border: 1px solid black;
+    padding: 20px;
+    margin: 20px auto 40px;
+    max-width: 800px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    position: relative;
+    z-index: 10;
+}
+
+.productForm input, .productForm button {
+    font-size: 1rem;
+}

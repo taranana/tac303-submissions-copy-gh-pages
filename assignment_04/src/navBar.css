@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Lexend+Giga:wght@100..900&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Poiret+One&display=swap');
+
+
+.navBar {
+    display: flex;
+    position: fixed;
+    z-index: 9999;
+    width: 100%;
+    top: 0;
+    left: 0;
+    align-items: center;
+    justify-content: space-between;
+    background: black;
+    padding: 12px 40px;
+    box-sizing: border-box;
+    font-family: "Poiret One", sans-serif;
+}
+
+.logo {
+    font-size: 24px;
+    color: white;
+    letter-spacing: 20px;
+    font-family: "Lexend Giga", sans-serif;
+    text-decoration: none;
+}
+
+.navLinks {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+.navLinks a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    transition: color 0.2 ease;
+}
+
+.navLinks a:hover {
+    color: gray;
+}
+

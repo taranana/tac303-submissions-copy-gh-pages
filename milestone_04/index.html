@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Milestone 02</title>
+        <meta name="description" content="Welcome to PluggedIn - the World's best curated library of music production plugins full of essential software for all your music production wants and needs. Our library is full of synthesizers, effects, and more. Enjoy your exploration."/>
+        <link rel="stylesheet" href="styles.css"/>
+    </head>
+    <body>
+        <header class="NavBar">
+            <h1 class="logo">PluggedIn</h1>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="browse.html">Browse Plugins</a></li>
+                    <li><a href="bookmarks.html">Bookmarks</a></li>
+                    <li><a href="#">About</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <section class="search-section">
+            <h2>Find Your Next Plugin</h2>
+            <form class="search-bar" id="searchForm">
+                <input type="text" id = "searchInput" placeholder="Search plugins, synths, effects..." name="search" />
+                <button type="submit">Search</button>
+            </form>
+
+            <script>
+                const searchForm = document.getElementById('searchForm');
+                const searchInput = document.getElementById('searchInput');
+
+                searchForm.addEventListener('submit', (e) => {
+                    e.preventDefault();
+                    const query = searchInput.value.trim().toLowerCase();
+                    if(query) {
+                        window.location.href = `browse.html?search=${encodeURIComponent(query)}`;
+                    }else {
+                        window.location.href = 'browse.html';
+                    }
+                });
+            </script>
+        </section>
+
+        <section class="featured">
+            <h2>Featured Plugins</h2>
+            <div class="plugin-grid">
+                <div class="plugin-card">
+                    <img src="images/serum.png" alt="Serum"/>
+                    <h3>Serum</h3> <!-- placeholder would be pulled from a database (not actually in static html) -->
+                </div>
+                <div class="plugin-card">
+                    <img src="images/valhalla.png" alt="Valhalla Reverb"/>
+                    <h3>Valhalla Supermassive</h3> <!-- placeholder would be pulled from a database (not actually in static html) -->
+                </div>
+                <div class="plugin-card">
+                    <img src="images/omnisphere.png" alt="Omnisphere"/>
+                    <h3>Omnisphere</h3> <!-- placeholder would be pulled from a database (not actually in static html) -->
+                </div>
+                <div class="plugin-card">
+                    <img src="images/rc20.png" alt="RC20"/>
+                    <h3>RC20</h3> <!-- placeholder would be pulled from a database (not actually in static html) -->
+                </div>
+            </div>
+        </section>
+
+        <section class="recent">
+            <h2>Recent Additions</h2>
+            <div class="recent-grid">
+                <div class="recent-item">
+                    <h4>Arturia EFX</h4>
+                </div>
+                <div class="recent-item">
+                    <h4>Fabfilter Saturn 2</h4>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p> 2025 PluggedIn - University of Southern California</p>
+        </footer>
+    </body>
+</html>

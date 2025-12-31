@@ -1,0 +1,67 @@
+.header {
+    padding: 67px;
+    margin: 0px;
+    color: white;
+    background-color: red;
+}
+
+.footer {
+    padding:41px;
+    background-color: red;
+    color: white;
+    text-align: center;
+    margin: 0px;
+}
+
+h1 {
+    text-align: center;
+    font-family: "Chicken", Arial, sans-serif;
+    font-size: 67px;    
+}
+
+h3 {
+    text-align: center;
+    font-family: "Chicken", Arial, sans-serif;
+    font-size: 41px;    
+}
+
+.container {
+    display: flex;
+    flex-direction: row;
+    margin: 1%;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    justify-self: center;
+}
+
+.item {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 30%;
+    height:auto;
+    width: 30%;
+    justify-content: center;
+    text-align: center;
+}
+
+.item img {
+    height: auto;
+
+}
+
+.item h2 {
+    font-family: "Chicken", Arial, sans-serif;
+    font-size: 41px;
+}
+
+#subtotal {
+    font-family: "Chicken", Arial, sans-serif;
+    font-size: 41px;
+    justify-self: center;
+}
+
+@font-face {
+    font-family: "Chicken";
+    src: url("chicken-hut-font/ChickenHut-ynKV.ttf");
+}

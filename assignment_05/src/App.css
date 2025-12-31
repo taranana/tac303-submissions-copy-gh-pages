@@ -1,0 +1,11 @@
+@import url('https://fonts.googleapis.com/css2?family=Lexend+Giga:wght@100..900&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Poiret+One&display=swap');
+
+
+
+.break2 {
+  height: 5px;
+  width: 100vw;
+  background-color: black;
+  box-sizing:border-box;
+  
+}

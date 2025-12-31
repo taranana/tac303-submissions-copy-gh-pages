@@ -1,0 +1,60 @@
+.header {
+    padding: 80px;
+    margin: 0px;
+    color: white;
+}
+
+h1 {
+    text-align: center;
+    font-family: "brontide", Arial, sans-serif;
+}
+
+body {
+    background-color: lightgray;
+}
+
+.footer {
+    padding: 60px;
+    height: 10px;
+    background-color: black;
+    color: white;
+    text-align: center;
+    margin: 0px;
+}
+.container {
+    display: flex;
+    margin: 0 auto;
+    justify-content: center;
+    justify-self: center;
+}
+
+@font-face {
+    font-family: "Quicksand";
+    src: url(https://fonts.google.com/specimen/Quicksand);   
+}
+
+@font-face {
+    font-family: "brontide";
+    src: url("brontide-font/BrontidevpDemoStyle2-ZV8E3.otf")
+}
+
+.navigation {
+    display: flex;
+    gap: 10px;
+    padding: 10px;
+    background:black;
+    justify-content: center;
+}
+
+.navigation button {
+    background: transparent;
+    color: white;
+    padding: 5px;
+
+}
+
+.navigation button:hover{
+    background: white;
+    color: black;
+}
+

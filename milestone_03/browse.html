@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">    
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse the extensive library of professional music production plugins on PluggedIn"/>
+    <title>Browse Plugins | PluggedIn</title>
+    <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+    <header class="NavBar">
+        <h1 class="logo">PluggedIn</h1>
+        <nav>   
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="browse.html">Browse Plugins</a></li>
+                <li><a href="#">Bookmarks</a></li>
+                <li><a href="#">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="filters">
+        <h2>Filter Plugins</h2>
+        <p>Select a Category to Explore</p>
+        <div class="filter-buttons">
+            <button class="filter-btn">All</button>
+            <button class="filter-btn">Synths</button>
+            <button class="filter-btn">Effects</button>
+            <button class="filter-btn">Utilities</button>
+        </div>
+
+        
+    </section>
+
+    <section class="plugin-list">
+        <h2>All Plugins</h2>
+        <div class="plugin-grid">
+            <div class="plugin-card" data-category="synths">
+                <img src="images/serum.png" alt="Serum"/>
+                <h3>Serum</h3>
+            </div>
+            <div class="plugin-card" data-category="effects">
+                <img src="images/valhalla.png" alt="Valhalla Reverb"/>
+                <h3>Valhalla Supermassive</h3>
+            </div>
+            <div class="plugin-card" data-category="synths">
+                <img src="images/omnisphere.png" alt="Omnisphere"/>
+                <h3>Omnisphere</h3>
+            </div>
+            <div class="plugin-card" data-category="effects">
+                <img src="images/rc20.png" alt="RC20"/>
+                <h3>RC20</h3>
+            </div>
+            <div class="plugin-card" data-category="effects">
+                <img src="images/decapitator.png" alt="decapitator"/>
+                <h3>Decapitator</h3>
+            </div>
+            <div class="plugin-card" data-category="effects">
+                <img src="images/filterfreak.png" alt="filterfreak"/>
+                <h3>FilterFreak</h3>
+            </div>
+            <div class="plugin-card" data-category="effects">
+                <img src="images/microshift.png" alt="microshift"/>
+                <h3>MicroShift</h3>
+            </div>
+            <div class="plugin-card" data-category="utilities">
+                <img src="images/scaler2.png" alt="scaler2"/>
+                <h3>Scaler2</h3>
+            </div>
+            <div class="plugin-card" data-category="synths">
+                <img src="images/vital.png" alt="vital"/>
+                <h3>Vital</h3>
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+        <p> 2025 PluggedIn - University of Southern California</p>
+    </footer>
+</body>
+
+<script>
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const pluginCards = document.querySelectorAll('.plugin-card');
+
+    filterButtons.forEach(button => {
+        button.addEventListener('click', () => {
+        filterButtons.forEach(btn => btn.classList.remove('active-filter'));
+        button.classList.add('active-filter');
+        const filter = button.textContent.trim().toLowerCase();
+        pluginCards.forEach(card => {
+            if (filter === 'all' || card.dataset.category === filter) {
+            card.classList.remove('hidden-card');
+            } else {
+            card.classList.add('hidden-card');
+            }
+        });
+        });
+    });
+
+    const params = new URLSearchParams(window.location.search);
+    const searchQuery = params.get('search');
+
+    if (searchQuery) {
+        const queryLower = searchQuery.toLowerCase();
+        pluginCards.forEach(card => {
+        const name = card.querySelector('h3').textContent.toLowerCase();
+        if (name.includes(queryLower)) {
+            card.classList.remove('hidden-card');
+        } else {
+            card.classList.add('hidden-card');
+        }
+        });
+    }
+</script>
+
+
+</html>

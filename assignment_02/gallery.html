@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <link rel="stylesheet" type="text/css" href="styles.css">
+        <title>Image Gallery</title>
+        <style>
+            .header{
+                background-image: url("images/gallerybackground.jpeg");
+                background-position: center bottom;
+            }
+            
+            .container {
+                flex-wrap: wrap;
+                width: 1240px;
+                background-color: gray;
+                justify-content: space-between;
+            }
+            .container .one_three {
+                height: auto;
+                margin: 1%;
+                flex: 0 1;
+                flex-basis: 30%;
+            }
+            
+            .container .two_two {
+                flex: 1;
+                margin: 1%;
+                flex-basis: 40%;
+            }
+
+            .container .two_one {
+                display: flex;
+                flex-direction: column;
+                flex:1;
+                border-style: none;
+                margin: 1%;
+            }
+            
+            .container .two_one .one_one {
+                flex: 1;
+                background-color: white;
+                height: auto;
+                margin: 2%;
+            }
+
+            .container .break {
+                width: 100%;
+                height:0px;
+                visibility: hidden;
+            }
+
+            .overlay {
+                position: absolute;
+                inset: 0;
+                display: flex;
+                background: rgba(0, 0, 0, 0.5); 
+                align-items: center;
+                justify-content: center;
+                opacity: 0;
+                transition: opacity .2s ease-in-out;
+                z-index: 1;
+            }
+
+            .container .one_three:hover .overlay{
+                opacity: 1;
+            }
+
+            .container .one_one:hover .overlay{
+                opacity: 1;
+            }
+
+            .container .two_two:hover .overlay{
+                opacity: 1;
+            }
+            .one_three, .one_one, .two_two {
+                position: relative;
+            }
+
+            .one_three > img, .one_one > img, .two_two > img {
+                width: 100%;
+                height: 100%;
+                object-fit:cover;
+                display: block;
+            }
+
+            .overlay .caption {
+                text-align: center;
+                z-index: 2;
+                font-family: "Quicksand", Arial, sans-serif;
+                color:azure;
+                font-size: large;
+            }
+
+
+        </style>
+    </head>
+    <body>
+        <div class="header">
+            <h1>Gallery</h1>
+        </div>
+        <div class = "navigation">
+            <button type = "button" onclick="location.href='interestpage.html'">Home</button>
+            <button type = "button" disabled>Gallery</button>
+        </div>
+        <div class="container">
+
+                <div class = "one_three">
+                    <img src="images/galleryimages/musicproductionsetup.jpg" alt="musicproductionsetup">
+                <div class = "overlay"><div class = "caption">Example Setup for Music Production</div></div>
+                </div>
+                <div class = "one_three">
+                <img src="images/galleryimages/daw.jpeg" alt="DAW">
+                <div class = "overlay"><div class = "caption">Example Digital Audio Workspace</div></div>
+                </div>
+                <div class = "one_three">
+                <img src="images/galleryimages/physicalmixer.jpeg" alt="physicalmixer">
+                <div class = "overlay"><div class = "caption">Physical Audio Mixer</div></div>
+            
+                </div>
+
+            <div class = "break"></div>
+
+            <div class = "two_one">
+                <div class = "one_one">
+                    <img src="images/galleryimages/FLlogo.jpeg" alt="FLlogo">
+                    <div class = "overlay"><div class = "caption">Logo for Popular DAW FL Studio</div></div>
+                </div>
+                <div class = "one_one">
+                    <img src="images/galleryimages/illenium.jpg" alt="Illenium">
+                    <div class = "overlay"><div class = "caption">Popular Music Producer ILLENIUM</div></div>
+                
+                </div>
+            </div>
+            <div class = "two_two">
+                <img src="images/galleryimages/isoxoperformance.jpeg" alt="isoxoperformance">
+                <div class = "overlay"><div class = "caption">DJ and Producer ISOxo Performs at the Shrine</div></div>
+            
+            </div>
+            <div class = "two_one">
+                <div class = "one_one">
+                    <img src="images/galleryimages/physicalsynth.jpg" alt="physicalsynth">
+                    <div class = "overlay"><div class = "caption">Physical Synthesizer which VSTs are based on</div></div>
+    
+                </div>
+                <div class = "one_one">
+                    <img src="images/galleryimages/basicwavemodulation.png" alt="basicwavemodulation">
+                    <div class = "overlay"><div class = "caption">Basic Example of Waveform Modulation</div></div>
+    
+                </div>
+            </div>
+
+            <div class = "break"></div>
+                <div class = "one_three">
+                    <img src="images/galleryimages/VSTplugins.jpeg" alt="VSTplugins">
+                    <div class = "overlay"><div class = "caption">Example VST Plugins Available for Use</div></div>
+                </div>
+                <div class = "one_three">
+                    <img src="images/galleryimages/abletonPreview.jpeg" alt="abletonPreview">
+                    <div class = "overlay"><div class = "caption">Preview of Working within the Ableton Live DAW</div></div>
+                </div>
+                <div class = "one_three">
+                    <img src="images/galleryimages/LA2Acomp.jpeg" alt="LA2ACompressor">
+                    <div class = "overlay"><div class = "caption">Popular Plugin known as the LA2A Compressor</div></div>
+                
+                </div>
+        </div>
+        <div class="footer">
+            University of Southern California 2025
+        </div>
+    </body>
+</html>

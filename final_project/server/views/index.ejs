@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Milestone 02</title>
+        <meta name="description" content="Welcome to PluggedIn - the World's best curated library of music production plugins full of essential software for all your music production wants and needs. Our library is full of synthesizers, effects, and more. Enjoy your exploration."/>
+        <link rel="stylesheet" href="/css/styles.css"/>
+    </head>
+    <body>
+        <%- include("partials/header") %>
+
+        <section class="search-section">
+            <h2>Find Your Next Plugin</h2>
+            <form class="search-bar" id="searchForm">
+                <input type="text" id = "searchInput" placeholder="Search plugins, synths, effects..." name="search" />
+                <button type="submit">Search</button>
+            </form>
+
+            <script>
+                const searchForm = document.getElementById('searchForm');
+                const searchInput = document.getElementById('searchInput');
+
+                searchForm.addEventListener('submit', (e) => {
+                    e.preventDefault();
+                    const query = searchInput.value.trim().toLowerCase();
+                    if(query) {
+                        window.location.href = `browse.html?search=${encodeURIComponent(query)}`;
+                    }else {
+                        window.location.href = 'browse.html';
+                    }
+                });
+            </script>
+        </section>
+
+        <section class="featured">
+            <h2>Featured Plugins</h2>
+            <div class="plugin-grid">
+                <% featured.forEach(p => { %>
+                    <div class="plugin-card">
+                        <img src="<%= p.image_url %>" alt="<%= p.name %>"/>
+                        <h3><%= p.name %></h3>
+                        <p style="color:#ccc;"><%= p.company %></p>
+                    </div>
+                <% }) %>
+            </div>
+        </section>
+
+        <section class="recent">
+            <h2>Recent Additions</h2>
+            <div class="recent-grid">
+                <div class="recent-item">
+                    <h4>Arturia EFX</h4>
+                </div>
+                <div class="recent-item">
+                    <h4>Fabfilter Saturn 2</h4>
+                </div>
+            </div>
+        </section>
+
+        <%- include("partials/footer") %>   
+    </body>
+</html>

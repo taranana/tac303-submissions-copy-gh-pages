@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Bookmark plugins you find interesting but don't have the time to look at yet. Choosing plugins can be daunting, so you should utilize our bookmarks feature to keep track of which plugins interest you."/>
+    
+  <title>Bookmarks - Plugin Library</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header class="NavBar">
+        <h1 class="logo">PluggedIn</h1>
+        <nav>   
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="browse.html">Browse Plugins</a></li>
+                <li><a href="bookmarks.html">Bookmarks</a></li>
+                <li><a href="#">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+  <div class="container" style="padding: 60px;">
+    <h1 style="color:#1db954; font-size:2.2rem; text-align:center;">Your Bookmarked Plugins</h1>
+
+    <div id="bookmarkGrid" class="plugin-grid" style="margin-top:50px;"></div>
+
+    <p id="emptyMessage" style="display:none; text-align:center; margin-top:40px; font-size:1.2rem; opacity:0.7;">
+      You haven't bookmarked anything yet.
+    </p>
+  </div>
+
+  <script>
+    function renderBookmarks() {
+      let bookmarks = JSON.parse(localStorage.getItem("bookmarks")) || [];
+      const grid = document.getElementById("bookmarkGrid");
+      const emptyMessage = document.getElementById("emptyMessage");
+
+      grid.innerHTML = "";
+
+      if (bookmarks.length === 0) {
+        emptyMessage.style.display = "block";
+        return;
+      }
+
+      emptyMessage.style.display = "none";
+
+      bookmarks.forEach(plugin => {
+        const card = document.createElement("div");
+        card.classList.add("plugin-card");
+
+        card.innerHTML = `
+          <img src="${plugin.image}" alt="${plugin.name}">
+          <h3>${plugin.name}</h3>
+          <p style="color:#ccc;">${plugin.company}</p>
+          <button class="remove-btn" data-id="${plugin.id}" 
+            style="
+              background-color:#1db954; 
+              border:none; 
+              padding:10px 20px; 
+              border-radius:25px; 
+              font-weight:600; 
+              cursor:pointer;
+              margin-top:auto;
+            ">
+            Remove Bookmark
+          </button>
+        `;
+
+        grid.appendChild(card);
+      });
+
+      document.querySelectorAll(".remove-btn").forEach(btn => {
+        btn.addEventListener("click", (e) => {
+          const id = e.target.dataset.id;
+
+          let bookmarks = JSON.parse(localStorage.getItem("bookmarks")) || [];
+          bookmarks = bookmarks.filter(b => b.id !== id);
+          localStorage.setItem("bookmarks", JSON.stringify(bookmarks));
+
+          renderBookmarks();
+        });
+      });
+    }
+
+    document.addEventListener("DOMContentLoaded", renderBookmarks);
+  </script>
+
+</body>
+</html>

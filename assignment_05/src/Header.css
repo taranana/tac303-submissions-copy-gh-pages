@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Lexend+Giga:wght@100..900&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Poiret+One&display=swap');
+
+
+.headerClass {
+    display: flex;
+    background-color: white;
+    color: black;
+    padding: 40px;
+    padding-top: 100px;
+    text-align: center;
+    justify-content: space-between;
+    box-sizing: border-box;
+    justify-self: center;
+    max-height: 100vh;
+  }
+  
+  .headerClass h1 {
+    font-size: 3rem;
+    font-family: "Lexend Giga", sans-serif;
+  }
+  
+  .headerClass p {
+    font-size: 2rem;
+    font-family: "Poiret One", sans-serif;
+  }
+  
+  .headerClass .image {
+    width: 50%;
+    height: auto;
+  
+  }
+  
+  .headerClass .image img {
+    object-fit: cover;
+    height: auto;
+    max-height: 100vh;
+    width: 100%;
+    box-sizing:border-box;
+  }
+  
+  .headerClass .text {
+    width: 50%;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    box-sizing:border-box;
+    height: auto;
+    align-items: center;
+  }
+  
+  .headerClass .break {
+    height: auto;
+    box-sizing:border-box;
+    visibility: hidden;
+    width: 5%;
+    padding: 50px;
+    
+  }
